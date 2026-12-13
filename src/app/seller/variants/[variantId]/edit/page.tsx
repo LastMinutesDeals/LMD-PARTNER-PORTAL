@@ -213,7 +213,7 @@ export default function EditVariantPage() {
   const fetchProduct = async () => {
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -236,7 +236,7 @@ export default function EditVariantPage() {
     try {
       const token = localStorage.getItem('admin_token');
 
-      const apiUrl = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants/${variantId}`;
+      const apiUrl = `/lmd/api/v1/retail/products/${productId}/variants/${variantId}`;
 
       const res = await fetch(apiUrl, {
         headers: {
@@ -587,8 +587,8 @@ export default function EditVariantPage() {
 
       // Use hotel-specific endpoint for hotel variants
       const endpoint = product?.product_type === 'hotel_booking'
-        ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/hotels/${productId}/variants/${variantId}`
-        : `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants/${variantId}`;
+        ? `/lmd/api/v1/retail/hotels/${productId}/variants/${variantId}`
+        : `/lmd/api/v1/retail/products/${productId}/variants/${variantId}`;
 
       // Debug: Log the data being sent
       console.log('Submitting data:', submitData);

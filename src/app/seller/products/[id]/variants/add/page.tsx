@@ -64,7 +64,7 @@ export default function AddVariant() {
     setError('');
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -132,7 +132,7 @@ export default function AddVariant() {
       const token = localStorage.getItem('admin_token');
       
       // Get pre-signed URL
-      const presignedResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/upload/presigned-url`, {
+      const presignedResponse = await fetch(`/lmd/api/v1/upload/presigned-url`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -204,7 +204,7 @@ export default function AddVariant() {
         images: finalImageUrl ? [{ url: finalImageUrl, is_primary: true }] : [],
       };
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}/variants`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,

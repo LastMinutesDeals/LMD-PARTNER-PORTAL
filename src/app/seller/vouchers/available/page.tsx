@@ -31,7 +31,7 @@ export default function SellerAvailableVouchersPage() {
           console.log('Token found:', !!token);
           
           const response = await fetch(
-            `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`,
+            `/lmd/api/v1/retail/vendor/profile`,
             {
               headers: {
                 'Authorization': token ? `Bearer ${token}` : '',

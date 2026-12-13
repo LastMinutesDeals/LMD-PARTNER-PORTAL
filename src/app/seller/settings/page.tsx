@@ -192,7 +192,7 @@ export default function SettingsPage() {
     try {
       const token = localStorage.getItem('admin_token');
 
-      const customerResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/auth/customer/profile`, {
+      const customerResponse = await fetch(`/lmd/api/v1/auth/customer/profile`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
 
@@ -212,7 +212,7 @@ export default function SettingsPage() {
         });
       }
 
-      const vendorResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`, {
+      const vendorResponse = await fetch(`/lmd/api/v1/retail/vendor/profile`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
 
@@ -236,7 +236,7 @@ export default function SettingsPage() {
         });
       }
 
-      const addressesResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/addresses`, {
+      const addressesResponse = await fetch(`/lmd/api/v1/addresses`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
 
@@ -246,7 +246,7 @@ export default function SettingsPage() {
       }
 
       if (vendorStore?.vendor_id) {
-        const documentsResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorStore.vendor_id}`, {
+        const documentsResponse = await fetch(`/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorStore.vendor_id}`, {
           headers: { 'Authorization': `Bearer ${token}` }
         });
 
@@ -272,7 +272,7 @@ export default function SettingsPage() {
 
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/auth/customer/profile`, {
+      const response = await fetch(`/lmd/api/v1/auth/customer/profile`, {
         method: 'PUT',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -318,7 +318,7 @@ export default function SettingsPage() {
 
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`, {
+      const response = await fetch(`/lmd/api/v1/retail/vendor/profile`, {
         method: 'PATCH',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -362,7 +362,7 @@ export default function SettingsPage() {
         delete cleanAddressData.coordinates;
       }
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/addresses`, {
+      const response = await fetch(`/lmd/api/v1/addresses`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -397,7 +397,7 @@ export default function SettingsPage() {
     setSaving(true);
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/addresses/${addressId}`, {
+      const response = await fetch(`/lmd/api/v1/addresses/${addressId}`, {
         method: 'DELETE',
         headers: { 'Authorization': `Bearer ${token}` }
       });

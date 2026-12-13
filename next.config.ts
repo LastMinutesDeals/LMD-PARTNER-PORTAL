@@ -17,10 +17,12 @@ const nextConfig: NextConfig = {
     ],
   },
   async rewrites() {
+    const origin = (process.env.BACKEND_URL || process.env.NEXT_PUBLIC_API_BASE_URL || "").replace(/\/+$/, "").replace(/\/lmd\/api(?:\/v1)?$/, "");
+    if (!/^https?:\/\/[^/]+$/.test(origin)) throw new Error("Configure BACKEND_URL as the existing backend origin");
     return [
       {
         source: '/lmd/api/:path*',
-        destination: `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/:path*`,
+        destination: `${origin}/lmd/api/:path*`,
       },
     ];
   },

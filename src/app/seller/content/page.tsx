@@ -150,12 +150,7 @@ export default function ContentDashboard() {
     }
   }, [success]);
 
-  useEffect(() => {
-    if (error) {
-      const timer = setTimeout(() => setError(''), 8000);
-      return () => clearTimeout(timer);
-    }
-  }, [error]);
+
 
   const fetchFiles = async () => {
     try {
@@ -164,7 +159,7 @@ export default function ContentDashboard() {
 
       const token = localStorage.getItem('admin_token');
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/list?limit=1000`,
+        `/lmd/api/v1/vendor-content/list?limit=1000`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -193,7 +188,7 @@ export default function ContentDashboard() {
     try {
       const token = localStorage.getItem('admin_token');
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/analytics/summary`,
+        `/lmd/api/v1/vendor-content/analytics/summary`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -304,7 +299,7 @@ export default function ContentDashboard() {
 
       // Get presigned URLs
       const presignedResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/batch-presigned-urls`,
+        `/lmd/api/v1/vendor-content/batch-presigned-urls`,
         {
           method: 'POST',
           headers: {
@@ -348,7 +343,7 @@ export default function ContentDashboard() {
         if (s3Response.ok) {
           // Confirm upload
           await fetch(
-            `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/confirm/${uploadInfo.contentId}`,
+            `/lmd/api/v1/vendor-content/confirm/${uploadInfo.contentId}`,
             {
               method: 'POST',
               headers: {
@@ -387,7 +382,7 @@ export default function ContentDashboard() {
     try {
       const token = localStorage.getItem('admin_token');
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/${fileId}`,
+        `/lmd/api/v1/vendor-content/${fileId}`,
         {
           method: 'DELETE',
           headers: {
@@ -424,7 +419,7 @@ export default function ContentDashboard() {
       let deletedCount = 0;
       for (const fileId of selectedFiles) {
         const response = await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/${fileId}`,
+          `/lmd/api/v1/vendor-content/${fileId}`,
           {
             method: 'DELETE',
             headers: {
@@ -454,7 +449,7 @@ export default function ContentDashboard() {
     try {
       const token = localStorage.getItem('admin_token');
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/${selectedFile._id}`,
+        `/lmd/api/v1/vendor-content/${selectedFile._id}`,
         {
           method: 'PATCH',
           headers: {
@@ -481,7 +476,7 @@ export default function ContentDashboard() {
 
   const handleCopyUrl = (file: MediaFile) => {
     const lmdUrl = file.lmdLink
-      ? `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/content/${file.lmdLink}`
+      ? `/lmd/api/v1/content/${file.lmdLink}`
       : file.cdnUrl || file.s3Url;
     navigator.clipboard.writeText(lmdUrl);
     setSuccess('LMD link copied to clipboard');
@@ -555,6 +550,7 @@ export default function ContentDashboard() {
     }
   };
 
+  if (error && !loading) return <div className="space-y-4"><h1 className="text-2xl font-bold">Content Gallery</h1><div role="alert" className="rounded-lg border border-red-200 bg-red-50 p-4">{error}<button className="ml-4 rounded bg-red-600 px-4 py-2 text-white" onClick={fetchFiles}>Try again</button></div></div>;
   if (loading) {
     return (
       <div className="flex items-center justify-center h-64">

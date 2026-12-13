@@ -107,7 +107,7 @@ export default function SellerStore() {
   const fetchStoreData = async () => {
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`, {
+      const response = await fetch(`/lmd/api/v1/retail/vendor/profile`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -130,7 +130,7 @@ export default function SellerStore() {
   const handleSave = async () => {
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`, {
+      const response = await fetch(`/lmd/api/v1/retail/vendor/profile`, {
         method: 'PATCH',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -170,7 +170,7 @@ export default function SellerStore() {
     try {
       const token = localStorage.getItem('admin_token');
 
-      const urlResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/images/${storeData.vendor_id}/upload-url`, {
+      const urlResponse = await fetch(`/lmd/api/v1/retail/vendor/images/${storeData.vendor_id}/upload-url`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -194,7 +194,7 @@ export default function SellerStore() {
 
         const cleanS3Url = data.uploadUrl.split('?')[0];
 
-        const updateResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/images/${storeData.vendor_id}/images`, {
+        const updateResponse = await fetch(`/lmd/api/v1/retail/vendor/images/${storeData.vendor_id}/images`, {
           method: 'PATCH',
           headers: {
             'Authorization': `Bearer ${token}`,

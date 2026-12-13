@@ -271,7 +271,7 @@ export default function EditProduct() {
       const token = localStorage.getItem('admin_token');
 
       // First, get the product to determine its type
-      const productResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const productResponse = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -283,10 +283,10 @@ export default function EditProduct() {
         if (product?.product_type !== 'hotel_booking') throw new Error('Accommodation only');
 
         // Use the appropriate endpoint based on product type
-        let apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`;
+        let apiEndpoint = `/lmd/api/v1/retail/products/${productId}`;
 
         if (product.product_type === 'hotel_booking') {
-          apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/hotels/${productId}`;
+          apiEndpoint = `/lmd/api/v1/retail/hotels/${productId}`;
         }
 
         const response = await fetch(apiEndpoint, {
@@ -712,9 +712,9 @@ export default function EditProduct() {
         console.log('formData.type_specific.event:', formData.type_specific.event);
       }
 
-      let apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`;
+      let apiEndpoint = `/lmd/api/v1/retail/products/${productId}`;
       if (formData.product_type === 'hotel_booking') {
-        apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/hotels/${productId}`;
+        apiEndpoint = `/lmd/api/v1/retail/hotels/${productId}`;
       }
 
       // For hotel products, ensure SKU is present before preparing data

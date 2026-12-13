@@ -85,7 +85,7 @@ export default function ContentLibraryModal({
       setLoading(true);
       const token = localStorage.getItem('admin_token');
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/vendor-content/list?limit=1000`,
+        `/lmd/api/v1/vendor-content/list?limit=1000`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,

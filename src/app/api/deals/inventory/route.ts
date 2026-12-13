@@ -27,8 +27,8 @@ export async function GET(request: NextRequest) {
     }
 
     // Make request to backend API
-    const backendUrl = process.env.BACKEND_URL || 'http://localhost:3000';
-    const response = await fetch(`${backendUrl}/api/retail/deals/inventory?${queryParams}`, {
+    const backendUrl = (process.env.BACKEND_URL || process.env.NEXT_PUBLIC_API_BASE_URL || '').replace(/\/+$/, '').replace(/\/lmd\/api(?:\/v1)?$/, '');
+    const response = await fetch(`${backendUrl}/lmd/api/v1/retail/deals/inventory?${queryParams}`, {
       headers: {
         'Authorization': `Bearer ${token}`,
         'Content-Type': 'application/json',

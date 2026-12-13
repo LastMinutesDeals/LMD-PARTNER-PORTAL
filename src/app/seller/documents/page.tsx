@@ -107,7 +107,7 @@ export default function SellerDocuments() {
 
       // First, get the vendor profile to get the vendor ID
       const profileResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/vendor/profile`,
+        `/lmd/api/v1/retail/vendor/profile`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -125,12 +125,12 @@ export default function SellerDocuments() {
         }
       } else {
         const errorData = await profileResponse.json();
-        setError(errorData.message || 'Failed to fetch vendor profile');
+        setError(errorData.message || 'Failed to fetch partner profile');
         setLoading(false);
       }
     } catch (error) {
       console.error('Error fetching vendor profile:', error);
-      setError('Failed to load vendor profile. Please try again.');
+      setError('Failed to load partner profile. Please try again.');
       setLoading(false);
     }
   };
@@ -147,7 +147,7 @@ export default function SellerDocuments() {
       
       // Fetch documents
       const docsResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorId}`,
+        `/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorId}`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -155,7 +155,7 @@ export default function SellerDocuments() {
       
       // Fetch document types
       const typesResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/types/vendor`,
+        `/lmd/api/v1/retail/documents/types/vendor`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -163,7 +163,7 @@ export default function SellerDocuments() {
       
       // Fetch statistics
       const statsResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/statistics?entity_type=SELLER&entity_id=${vendorId}`,
+        `/lmd/api/v1/retail/documents/statistics?entity_type=SELLER&entity_id=${vendorId}`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -177,7 +177,7 @@ export default function SellerDocuments() {
           console.error('Documents API error:', docsData.message);
         }
       } else {
-        console.error('Documents API failed:', docsResponse.status);
+        throw new Error("Documents request failed: " + docsResponse.status);
       }
 
       if (typesResponse.ok) {
@@ -225,7 +225,7 @@ export default function SellerDocuments() {
 
       // Step 1: Get presigned URL
       const urlResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/upload-url`,
+        `/lmd/api/v1/retail/documents/upload-url`,
         {
           method: 'POST',
           headers: {
@@ -267,7 +267,7 @@ export default function SellerDocuments() {
       // Extract clean base URL from the presigned URL (remove query parameters)
       const cleanS3Url = upload_url.split('?')[0];
       const recordResponse = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents`,
+        `/lmd/api/v1/retail/documents`,
         {
           method: 'POST',
           headers: {
@@ -333,7 +333,7 @@ export default function SellerDocuments() {
       }
 
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/${documentId}`,
+        `/lmd/api/v1/retail/documents/${documentId}`,
         {
           method: 'DELETE',
           headers: { 'Authorization': `Bearer ${token}` },
@@ -364,7 +364,7 @@ export default function SellerDocuments() {
       }
 
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/bulk`,
+        `/lmd/api/v1/retail/documents/bulk`,
         {
           method: 'POST',
           headers: {
@@ -399,7 +399,7 @@ export default function SellerDocuments() {
     try {
       // Get all documents for this vendor
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorId}&limit=1000`,
+        `/lmd/api/v1/retail/documents?entity_type=SELLER&entity_id=${vendorId}&limit=1000`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -432,7 +432,7 @@ export default function SellerDocuments() {
         const cleanS3Url = `https://${s3Bucket}.s3.${s3Region}.amazonaws.com/${doc.s3_key}`;
 
         const updateResponse = await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/documents/${doc._id}/metadata`,
+          `/lmd/api/v1/retail/documents/${doc._id}/metadata`,
           {
             method: 'PATCH',
             headers: {
@@ -477,7 +477,7 @@ export default function SellerDocuments() {
 
       // Get all products for this vendor
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/vendor/${vendorId}?limit=1000`,
+        `/lmd/api/v1/retail/products/vendor/${vendorId}?limit=1000`,
         {
           headers: { 'Authorization': `Bearer ${token}` },
         }
@@ -525,7 +525,7 @@ export default function SellerDocuments() {
         });
 
         const updateResponse = await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${product._id}`,
+          `/lmd/api/v1/retail/products/${product._id}`,
           {
             method: 'PUT',
             headers: {

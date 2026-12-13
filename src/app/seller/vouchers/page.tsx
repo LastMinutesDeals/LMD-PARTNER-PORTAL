@@ -49,7 +49,7 @@ export default function SellerVoucherPOSPage() {
         if (currentStore) return;
         const token = localStorage.getItem('admin_token') || localStorage.getItem('seller_token');
         if (!token) return;
-        const baseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:4000';
+        const baseUrl = '';
         const resp = await fetch(`${baseUrl}/lmd/api/v1/retail/vendor/profile`, {
           headers: {
             Authorization: `Bearer ${token}`,
