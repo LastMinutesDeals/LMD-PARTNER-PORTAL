@@ -163,10 +163,10 @@ export default function AddProductPage() {
       const token = localStorage.getItem('admin_token');
       
       // Determine the correct API endpoint based on product type
-      let apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products`;
+      let apiEndpoint = `/lmd/api/v1/retail/products`;
       
       if (formData.product_type === 'hotel_booking') {
-        apiEndpoint = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/hotels`;
+        apiEndpoint = `/lmd/api/v1/retail/hotels`;
       }
 
       // For hotel products, ensure SKU is present before preparing data

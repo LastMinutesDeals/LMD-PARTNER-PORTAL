@@ -106,7 +106,7 @@ export default function ProductDetail() {
     setError('');
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -130,7 +130,7 @@ export default function ProductDetail() {
   const fetchProductVariants = async (productId: string) => {
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}/variants`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -161,7 +161,7 @@ export default function ProductDetail() {
 
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`,
@@ -184,7 +184,7 @@ export default function ProductDetail() {
 
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants/${variantId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}/variants/${variantId}`, {
         method: 'DELETE',
         headers: {
           'Authorization': `Bearer ${token}`,

@@ -313,7 +313,7 @@ const NotificationManager: React.FC = () => {
                   console.log('Testing server connectivity...');
                   
                   // Test basic server connectivity
-                  const response = await fetch('http://localhost:4000/lmd/api/v1/health', {
+                  const response = await fetch('/lmd/api/v1/health', {
                     method: 'GET',
                     headers: {
                       'Content-Type': 'application/json',

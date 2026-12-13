@@ -70,7 +70,7 @@ export default function BrandSelector({
       
       // Use the vendor-specific endpoint that includes _id field
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_BRANDS}`,
+        `${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_BRANDS}`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -85,7 +85,7 @@ export default function BrandSelector({
         console.error('Failed to fetch brands:', response.status);
         // Fallback to public endpoint if vendor endpoint fails
         const fallbackResponse = await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/brands/get-all`
+          `/lmd/api/v1/retail/brands/get-all`
         );
         if (fallbackResponse.ok) {
           const fallbackData = await fallbackResponse.json();
@@ -97,7 +97,7 @@ export default function BrandSelector({
       // Fallback to public endpoint if vendor endpoint fails
       try {
         const fallbackResponse = await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/brands/get-all`
+          `/lmd/api/v1/retail/brands/get-all`
         );
         if (fallbackResponse.ok) {
           const fallbackData = await fallbackResponse.json();

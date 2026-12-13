@@ -113,7 +113,7 @@ export default function SellerAnalytics() {
         return;
       }
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/statistics/analytics?timeRange=${timeRange}`, {
+      const response = await fetch(`/lmd/api/v1/retail/statistics/analytics?timeRange=${timeRange}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -150,15 +150,15 @@ export default function SellerAnalytics() {
 
   if (error) {
     return (
-      <div className="flex flex-col items-center justify-center h-64">
+      <div className="space-y-4"><h1 className="text-2xl font-bold">Analytics</h1><div role="alert" className="rounded-lg border border-red-200 bg-red-50 p-4">
         <div className="text-red-500 text-lg mb-4">{error}</div>
         <button 
           onClick={fetchAnalytics}
-          className="px-4 py-2 bg-green-500 text-white rounded-md hover:bg-green-600 transition-colors"
+          className="px-4 py-2 bg-red-600 text-white rounded-md hover:bg-red-700 transition-colors"
         >
           Try Again
         </button>
-      </div>
+      </div></div>
     );
   }
 
@@ -168,7 +168,7 @@ export default function SellerAnalytics() {
       <div className="flex justify-between items-center">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Analytics</h1>
-          <p className="text-gray-600">Track your store performance and insights</p>
+          <p className="text-gray-600">Track your property performance and insights</p>
           {analytics.vendorInfo && (
             <div className="mt-2 text-sm text-gray-500">
               <span className="font-medium">{analytics.vendorInfo.store_name}</span>

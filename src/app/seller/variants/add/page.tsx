@@ -183,7 +183,7 @@ export default function AddVariantPage() {
     try {
       setLoading(true);
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -360,7 +360,7 @@ export default function AddVariantPage() {
       console.log('HSN Code being sent:', submitData.hsn_code);
       console.log('Deal info being sent:', submitData.deal_info);
 
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}/variants`, {
+      const response = await fetch(`/lmd/api/v1/retail/products/${productId}/variants`, {
         method: 'POST',
         headers: {
           'Authorization': `Bearer ${token}`,

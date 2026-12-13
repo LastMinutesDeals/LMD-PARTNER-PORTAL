@@ -60,7 +60,7 @@ export default function HotelAvailabilityPage() {
       const token = localStorage.getItem('admin_token');
       
       // First, get the product to determine its type
-      const productResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${productId}`, {
+      const productResponse = await fetch(`/lmd/api/v1/retail/products/${productId}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -95,7 +95,7 @@ export default function HotelAvailabilityPage() {
     try {
       const token = localStorage.getItem('admin_token');
       
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/hotels/${productId}/variants/${variantId}/availability`, {
+      const response = await fetch(`/lmd/api/v1/retail/hotels/${productId}/variants/${variantId}/availability`, {
         method: 'PUT',
         headers: {
           'Authorization': `Bearer ${token}`,

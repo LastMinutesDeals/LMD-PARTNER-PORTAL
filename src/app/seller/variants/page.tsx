@@ -219,7 +219,7 @@ export default function VariantsPage() {
     setLoadingProducts(true);
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_PROFILE}`, {
+      const response = await fetch(`${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_PROFILE}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -255,7 +255,7 @@ export default function VariantsPage() {
         queryParams.append('product_type', type);
       }
 
-      const productsResponse = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}${API_CONFIG.ENDPOINTS.RETAIL.PRODUCTS_BY_VENDOR(vendorStoreId)}?${queryParams}`, {
+      const productsResponse = await fetch(`${API_CONFIG.ENDPOINTS.RETAIL.PRODUCTS_BY_VENDOR(vendorStoreId)}?${queryParams}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },
@@ -362,7 +362,7 @@ export default function VariantsPage() {
 
       // Use the new vendor-specific endpoint
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_VARIANTS}?${queryParams}`,
+        `${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_VARIANTS}?${queryParams}`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -434,7 +434,7 @@ export default function VariantsPage() {
       if (!variant) throw new Error('Variant not found');
 
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${variant.product_id}/variants/${stockUpdateData.variantId}/stock`,
+        `/lmd/api/v1/retail/products/${variant.product_id}/variants/${stockUpdateData.variantId}/stock`,
         {
           method: 'PATCH',
           headers: {
@@ -476,7 +476,7 @@ export default function VariantsPage() {
         if (!variant) continue;
 
         await fetch(
-          `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${variant.product_id}/variants/${variantId}/stock`,
+          `/lmd/api/v1/retail/products/${variant.product_id}/variants/${variantId}/stock`,
           {
             method: 'PATCH',
             headers: {
@@ -531,7 +531,7 @@ export default function VariantsPage() {
       }
 
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/products/${variant.product_id}/variants/${variantId}`,
+        `/lmd/api/v1/retail/products/${variant.product_id}/variants/${variantId}`,
         {
           method: 'DELETE',
           headers: {
@@ -668,8 +668,8 @@ export default function VariantsPage() {
     <div className="p-6">
       <div className="flex justify-between items-center mb-6 relative">
         <div>
-          <h1 className="text-2xl font-bold text-gray-900">Product Variants</h1>
-          <p className="text-gray-600">Manage your product variants and inventory</p>
+          <h1 className="text-2xl font-bold text-gray-900">Rooms & Inventory</h1>
+          <p className="text-gray-600">Manage room types and availability</p>
         </div>
         <div className="fixed lg:relative bottom-4 right-4 lg:bottom-auto lg:right-auto flex flex-col lg:flex-row gap-2 z-50 lg:z-auto items-end lg:items-center">
           {selectedVariants.length > 0 && (
@@ -696,7 +696,7 @@ export default function VariantsPage() {
               className="bg-blue-600 text-white px-4 py-3 lg:py-2 rounded-lg lg:rounded-lg rounded-full lg:rounded shadow-lg lg:shadow-none flex items-center gap-2 hover:bg-blue-700 transition-all font-medium text-sm"
             >
               <Plus className="h-5 w-5 lg:h-4 lg:w-4" />
-              <span className={selectedVariants.length > 0 ? "hidden lg:inline" : ""}>Add Variant</span>
+              <span className={selectedVariants.length > 0 ? "hidden lg:inline" : ""}>Add Room</span>
             </button>
           )}
         </div>
@@ -722,7 +722,7 @@ export default function VariantsPage() {
               <AlertTriangle className="h-6 w-6 text-orange-600" />
             </div>
             <div className="ml-4">
-              <p className="text-sm font-medium text-gray-600">Low Stock</p>
+              <p className="text-sm font-medium text-gray-600">Low Availability</p>
               <p className="text-2xl font-bold text-orange-600">{stockStats.lowStockVariants}</p>
             </div>
           </div>
@@ -734,7 +734,7 @@ export default function VariantsPage() {
               <XCircle className="h-6 w-6 text-red-600" />
             </div>
             <div className="ml-4">
-              <p className="text-sm font-medium text-gray-600">Out of Stock</p>
+              <p className="text-sm font-medium text-gray-600">Sold Out</p>
               <p className="text-2xl font-bold text-red-600">{stockStats.outOfStockVariants}</p>
             </div>
           </div>
@@ -761,7 +761,7 @@ export default function VariantsPage() {
           <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-5 w-5 text-gray-400" />
           <input
             type="text"
-            placeholder="Search variants..."
+            placeholder="Search rooms..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="pl-10 w-full border border-gray-300 rounded-lg px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white"
@@ -785,7 +785,7 @@ export default function VariantsPage() {
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 h-4 w-4 text-gray-400" />
               <input
                 type="text"
-                placeholder="Search variants, brands..."
+                placeholder="Search rooms..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 className="pl-10 w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -802,7 +802,7 @@ export default function VariantsPage() {
               <option value="all">All Status</option>
               <option value="active">Active</option>
               <option value="inactive">Inactive</option>
-              <option value="out_of_stock">Out of Stock</option>
+              <option value="out_of_stock">Sold Out</option>
               <option value="sold_out">Sold Out</option>
               <option value="expired">Expired</option>
             </select>
@@ -814,27 +814,12 @@ export default function VariantsPage() {
               onChange={(e) => setStockFilter(e.target.value)}
               className="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
-              <option value="all">All Stock</option>
-              <option value="low">Low Stock</option>
-              <option value="out">Out of Stock</option>
+              <option value="all">All Availability</option>
+              <option value="low">Low Availability</option>
+              <option value="out">Sold Out</option>
             </select>
           </div>
-          <div>
-            <label className="block text-sm font-medium text-gray-700 mb-1">Brand</label>
-            <select
-              value={brandFilter}
-              onChange={(e) => setBrandFilter(e.target.value)}
-              className="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
-            >
-              <option value="all">All Brands</option>
-              {Array.from(new Set(variants.map(v => getVariantBrand(v)).filter(Boolean))).map(brand => (
-                <option key={brand} value={brand}>{brand}</option>
-              ))}
-              {variants.some(v => !getVariantBrand(v)) && (
-                <option value="no-brand">No Brand</option>
-              )}
-            </select>
-          </div>
+          
           <div className="flex items-end">
             <button
               onClick={() => {
@@ -872,7 +857,7 @@ export default function VariantsPage() {
                   <option value="all">All Status</option>
                   <option value="active">Active</option>
                   <option value="inactive">Inactive</option>
-                  <option value="out_of_stock">Out of Stock</option>
+                  <option value="out_of_stock">Sold Out</option>
                   <option value="sold_out">Sold Out</option>
                   <option value="expired">Expired</option>
                 </select>
@@ -884,27 +869,12 @@ export default function VariantsPage() {
                   onChange={(e) => setStockFilter(e.target.value)}
                   className="w-full border border-gray-300 rounded-lg px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50"
                 >
-                  <option value="all">All Stock</option>
-                  <option value="low">Low Stock</option>
-                  <option value="out">Out of Stock</option>
+                  <option value="all">All Availability</option>
+                  <option value="low">Low Availability</option>
+                  <option value="out">Sold Out</option>
                 </select>
               </div>
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Brand</label>
-                <select
-                  value={brandFilter}
-                  onChange={(e) => setBrandFilter(e.target.value)}
-                  className="w-full border border-gray-300 rounded-lg px-3 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500 bg-gray-50"
-                >
-                  <option value="all">All Brands</option>
-                  {Array.from(new Set(variants.map(v => getVariantBrand(v)).filter(Boolean))).map(brand => (
-                    <option key={brand} value={brand}>{brand}</option>
-                  ))}
-                  {variants.some(v => !getVariantBrand(v)) && (
-                    <option value="no-brand">No Brand</option>
-                  )}
-                </select>
-              </div>
+              
 
               <div className="flex gap-3 mt-4 pt-4 border-t">
                 <button
@@ -933,7 +903,7 @@ export default function VariantsPage() {
 
       {error && (
         <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg mb-6">
-          {error}
+          {error}<button className="ml-4 rounded bg-red-600 px-4 py-2 text-white" onClick={fetchVariants}>Try again</button>
         </div>
       )}
 
@@ -944,8 +914,8 @@ export default function VariantsPage() {
           <div className="p-6 border-b border-gray-200">
             <div className="flex items-center justify-between">
               <div>
-                <h3 className="text-lg font-medium text-gray-900">Select Product for New Variant</h3>
-                <p className="text-sm text-gray-600">Choose a product to add a new variant</p>
+                <h3 className="text-lg font-medium text-gray-900">Select Property for New Room</h3>
+                <p className="text-sm text-gray-600">Choose a property to add a room</p>
               </div>
               <button
                 onClick={() => setShowProductSelector(false)}
@@ -1138,12 +1108,8 @@ export default function VariantsPage() {
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Variant
                 </th>
-                <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  Brand
-                </th>
-                <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  SKU
-                </th>
+                
+                
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Price
                 </th>
@@ -1153,9 +1119,7 @@ export default function VariantsPage() {
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Status
                 </th>
-                <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
-                  HSN Code
-                </th>
+                
                 <th className="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">
                   Deal Info
                 </th>
@@ -1206,21 +1170,8 @@ export default function VariantsPage() {
                         </div>
                       </div>
                     </td>
-                    <td className="px-4 py-3 lg:px-6 lg:py-4 whitespace-normal lg:whitespace-nowrap flex lg:table-cell items-center justify-between lg:justify-start border-none text-sm text-gray-900 border-t lg:border-t-0">
-                      <span className="lg:hidden text-xs font-semibold text-gray-500 uppercase">Brand</span>
-                      <div className="flex items-center">
-                        <span className={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${getVariantBrand(variant)
-                          ? 'bg-blue-100 text-blue-800'
-                          : 'bg-gray-100 text-gray-600'
-                          }`}>
-                          {getVariantBrand(variant) || 'No Brand'}
-                        </span>
-                      </div>
-                    </td>
-                    <td className="px-4 py-3 lg:px-6 lg:py-4 whitespace-normal break-all lg:whitespace-nowrap lg:break-normal flex lg:table-cell items-center justify-between lg:justify-start border-none text-sm text-gray-900">
-                      <span className="lg:hidden text-xs font-semibold text-gray-500 uppercase shrink-0 mr-4">SKU</span>
-                      <span className="text-right">{variant.sku}</span>
-                    </td>
+                    
+                    
                     <td className="px-4 py-3 lg:px-6 lg:py-4 whitespace-normal lg:whitespace-nowrap flex lg:table-cell items-center justify-between lg:justify-start border-none">
                       <span className="lg:hidden text-xs font-semibold text-gray-500 uppercase shrink-0 mr-4">Price</span>
                       <div className="text-right lg:text-left">
@@ -1277,7 +1228,7 @@ export default function VariantsPage() {
                         {variant.is_low_stock && (
                           <div className="text-sm text-orange-600 flex items-center justify-end lg:justify-start mt-1">
                             <AlertTriangle className="h-3 w-3 mr-1 shrink-0" />
-                            Low Stock
+                            Low Availability
                           </div>
                         )}
                         <div className="text-xs text-gray-500 mt-1 lg:text-left">
@@ -1292,10 +1243,7 @@ export default function VariantsPage() {
                         <span className="ml-1 capitalize">{variant.status.replace('_', ' ')}</span>
                       </span>
                     </td>
-                    <td className="px-4 py-3 lg:px-6 lg:py-4 whitespace-normal lg:whitespace-nowrap flex lg:table-cell items-center justify-between lg:justify-start border-none text-sm text-gray-900">
-                      <span className="lg:hidden text-xs font-semibold text-gray-500 uppercase hover:text-gray-900 shrink-0 mr-4">HSN</span>
-                      <span className="text-right">{variant.hsn_code || '-'}</span>
-                    </td>
+                    
                     <td className="px-4 py-3 lg:px-6 lg:py-4 whitespace-normal lg:whitespace-nowrap flex lg:table-cell items-center justify-between lg:justify-start border-none lg:whitespace-nowrap">
                       <span className="lg:hidden text-xs font-semibold text-gray-500 uppercase self-start mt-1 shrink-0 mr-4">Deal Info</span>
                       <div className="text-right lg:text-left flex-1 lg:flex-none flex justify-end lg:justify-start">
@@ -1501,17 +1449,13 @@ export default function VariantsPage() {
                             <div className="space-y-1 text-sm">
                               <div>Available: {variant.stock.quantity}</div>
                               <div>Reserved: {variant.stock.reserved_quantity}</div>
-                              <div>Low Stock Threshold: {variant.stock.low_stock_threshold}</div>
+                              <div>Low Availability Threshold: {variant.stock.low_stock_threshold}</div>
                             </div>
                           </div>
                           <div>
-                            <h4 className="font-medium text-gray-900 mb-2">Brand & Attributes</h4>
+                            <h4 className="font-medium text-gray-900 mb-2">Room Attributes</h4>
                             <div className="space-y-1 text-sm">
-                              <div className="font-medium">
-                                Brand: <span className={getVariantBrand(variant) ? 'text-blue-800' : 'text-gray-600'}>
-                                  {getVariantBrand(variant) || 'No Brand'}
-                                </span>
-                              </div>
+                              
                               {variant.attributes?.map((attr, idx) => (
                                 <div key={idx}>{attr.name}: {attr.value}</div>
                               ))}
@@ -1591,10 +1535,10 @@ export default function VariantsPage() {
         )}
       </div>
 
-      {filteredVariants.length === 0 && !loading && !showProductSelector && (
+      {filteredVariants.length === 0 && !error && !loading && !showProductSelector && (
         <div className="text-center py-12">
           <Package className="mx-auto h-12 w-12 text-gray-400" />
-          <h3 className="mt-2 text-sm font-medium text-gray-900">No variants found</h3>
+          <h3 className="mt-2 text-sm font-medium text-gray-900">No rooms found</h3>
           <p className="mt-1 text-sm text-gray-500">
             Get started by creating a new product variant.
           </p>
@@ -1604,7 +1548,7 @@ export default function VariantsPage() {
               className="inline-flex items-center px-4 py-2 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700"
             >
               <Plus className="-ml-1 mr-2 h-5 w-5" />
-              Add Variant
+              Add Room
             </button>
           </div>
         </div>

@@ -103,7 +103,7 @@ export default function BasicProductInfo({ formData, updateFormData, updateNeste
       };
 
       const categoryType = getCategoryType(formData.product_type);
-      const url = `${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/categories?type=${categoryType}`;
+      const url = `/lmd/api/v1/retail/categories?type=${categoryType}`;
       
       const response = await fetch(url, {
         headers: {
@@ -134,7 +134,7 @@ export default function BasicProductInfo({ formData, updateFormData, updateNeste
   const fetchSubcategories = async (categoryId: string) => {
     try {
       const token = localStorage.getItem('admin_token');
-      const response = await fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/lmd/api/v1/retail/categories/${categoryId}/subcategories`, {
+      const response = await fetch(`/lmd/api/v1/retail/categories/${categoryId}/subcategories`, {
         headers: {
           'Authorization': `Bearer ${token}`,
         },

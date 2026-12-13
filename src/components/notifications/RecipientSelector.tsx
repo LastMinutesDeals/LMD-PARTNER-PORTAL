@@ -127,7 +127,7 @@ export default function RecipientSelector({
       }
 
       const response = await fetch(
-        `${process.env.NEXT_PUBLIC_API_BASE_URL}${endpoint}`,
+        `${endpoint}`,
         {
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -202,7 +202,7 @@ export default function RecipientSelector({
           try {
             const fallbackEndpoint = `${API_CONFIG.ENDPOINTS.RETAIL.VENDOR_STORES}?${queryParams}`;
             const fallbackResponse = await fetch(
-              `${process.env.NEXT_PUBLIC_API_BASE_URL}${fallbackEndpoint}`,
+              `${fallbackEndpoint}`,
               {
                 headers: {
                   'Authorization': `Bearer ${token}`,

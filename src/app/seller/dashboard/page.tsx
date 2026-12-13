@@ -71,7 +71,7 @@ export default function SellerDashboard() {
         throw new Error('No authentication token found. Please log in again.');
       }
 
-      const apiBaseUrl = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:4000';
+      const apiBaseUrl = '';
       const url = `${apiBaseUrl}/lmd/api/v1/retail/dashboard/seller`;
 
       const response = await fetch(url, {
@@ -172,21 +172,21 @@ export default function SellerDashboard() {
   const quickActions = [
     {
       name: 'View Properties',
-      description: 'Browse and manage your products',
+      description: 'Browse and manage your properties',
       icon: Eye,
       href: '/seller/products',
       color: 'bg-blue-100 text-blue-600',
     },
     {
       name: 'Add Property',
-      description: 'Create a new product listing',
+      description: 'Create a new property listing',
       icon: Plus,
       href: '/seller/products/add',
       color: 'bg-green-100 text-green-600',
     },
     {
       name: 'Manage Business',
-      description: 'Update your store information',
+      description: 'Update your business information',
       icon: Store,
       href: '/seller/store',
       color: 'bg-purple-100 text-purple-600',
@@ -215,9 +215,9 @@ export default function SellerDashboard() {
       {/* Header */}
       <div className="flex justify-between items-center">
         <div>
-          <h1 className="text-2xl font-bold text-black">Seller Dashboard</h1>
+          <h1 className="text-2xl font-bold text-black">Partner Dashboard</h1>
           <p className="mt-1 text-sm text-black">
-            Welcome back! Here's what's happening with your store today.
+            Welcome back! Here's what's happening with your properties today.
           </p>
         </div>
         <button
@@ -240,7 +240,7 @@ export default function SellerDashboard() {
             <div className="ml-3">
               <h3 className="text-sm font-medium text-red-800">Error loading dashboard</h3>
               {/* FIX 3: Show full error detail so it's easy to debug */}
-              <div className="mt-2 text-sm text-red-700 font-mono break-all">{error}</div>
+              <div className="mt-2 text-sm text-red-700 font-mono break-all">{error}</div><button className="mt-2 rounded bg-red-600 px-4 py-2 text-white" onClick={loadDashboardData}>Try again</button>
             </div>
           </div>
         </div>
@@ -266,7 +266,7 @@ export default function SellerDashboard() {
                     </dt>
                     <dd className="flex items-baseline">
                       <div className="text-2xl font-semibold text-black">
-                        {stat.value}
+                        {error || loading ? "—" : stat.value}
                       </div>
                       {stat.change !== null && <div className={`ml-2 flex items-baseline text-sm font-semibold ${stat.change >= 0 ? 'text-green-600' : 'text-red-600'
                         }`}>
