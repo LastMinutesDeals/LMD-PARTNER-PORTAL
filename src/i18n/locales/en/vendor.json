@@ -1,0 +1,273 @@
+{
+  "vendorTypes": {
+    "Retail": {
+      "core": {
+        "item": "Product",
+        "item_plural": "Products",
+        "item_option": "Variant",
+        "item_option_plural": "Variants",
+        "order": "Order",
+        "order_plural": "Orders",
+        "order_action_create": "Create Order",
+        "order_action_view": "View Order"
+      },
+      "actions": {
+        "add_item_new": "Add Product (New)",
+        "add_item_modal": "Add Product (Modal)",
+        "search_placeholder": "Search products..."
+      }
+    },
+    "Hotel": {
+      "core": {
+        "item": "Room",
+        "item_plural": "Rooms",
+        "item_option": "Room Option",
+        "item_option_plural": "Room Options",
+        "order": "Booking",
+        "order_plural": "Bookings",
+        "order_action_create": "Create Booking",
+        "order_action_view": "View Booking"
+      },
+      "actions": {
+        "add_item_new": "Add Room (New)",
+        "add_item_modal": "Add Room (Modal)",
+        "search_placeholder": "Search rooms..."
+      }
+    },
+    "Buffet": {
+      "core": {
+        "item": "Buffet",
+        "item_plural": "Buffets",
+        "item_option": "Buffet Option",
+        "item_option_plural": "Buffet Options",
+        "order": "Booking",
+        "order_plural": "Bookings",
+        "order_action_create": "Create Buffet Booking",
+        "order_action_view": "View Buffet Booking"
+      },
+      "actions": {
+        "add_item_new": "Add Buffet (New)",
+        "add_item_modal": "Add Buffet (Modal)",
+        "search_placeholder": "Search buffets..."
+      }
+    },
+    "Movies": {
+      "core": {
+        "item": "Show",
+        "item_plural": "Shows",
+        "item_option": "Seat Type",
+        "item_option_plural": "Seat Types",
+        "order": "Booking",
+        "order_plural": "Bookings",
+        "order_action_create": "Create Booking",
+        "order_action_view": "View Booking"
+      },
+      "actions": {
+        "add_item_new": "Add Show (New)",
+        "add_item_modal": "Add Show (Modal)",
+        "search_placeholder": "Search shows..."
+      }
+    },
+    "Event": {
+      "core": {
+        "item": "Event",
+        "item_plural": "Events",
+        "item_option": "Ticket Type",
+        "item_option_plural": "Ticket Types",
+        "order": "Booking",
+        "order_plural": "Bookings",
+        "order_action_create": "Create Booking",
+        "order_action_view": "View Booking"
+      },
+      "actions": {
+        "add_item_new": "Add Event (New)",
+        "add_item_modal": "Add Event (Modal)",
+        "search_placeholder": "Search events..."
+      }
+    }
+  },
+  "ui": {
+    "dashboard": "Dashboard",
+    "categories": "Categories",
+    "subcategories": "Subcategories",
+    "brands": "Brands",
+    "vendors": "Vendors",
+    "customers": "Customers",
+    "payouts": "Payouts",
+    "wishlist": "Wishlist",
+    "vouchers": "Vouchers",
+    "fcm": "FCM Messaging",
+    "advertising": "Advertising",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "discounts": "Discounts",
+    "debug": "Debug",
+    "logout": "Logout",
+    "bulk_upload": "Bulk Upload",
+    "bulk_actions": "Bulk Actions",
+    "loading": "Loading",
+    "loading_items": "Loading items...",
+    "no_items_found": "No items found",
+    "adjust_filters": "Try adjusting your filters or search term.",
+    "get_started": "Get started by adding your first",
+    "add_first": "Add Your First",
+    "all_categories": "All Categories",
+    "all_subcategories": "All Subcategories",
+    "all_vendors": "All Vendors",
+    "all_status": "All Status",
+    "all_types": "All Types",
+    "status_active": "Active",
+    "status_inactive": "Inactive",
+    "status_draft": "Draft",
+    "status_pending": "Pending",
+    "clear_filters": "Clear All Filters",
+    "stock": "Stock",
+    "item_details": "Item Details",
+    "item_attributes": "Item Attributes",
+    "created": "Created",
+    "updated": "Updated",
+    "warranty": "Warranty",
+    "return_policy": "Return Policy",
+    "days": "days",
+    "not_allowed": "Not allowed",
+    "no_variants": "No variants available",
+    "no_variants_for_item": "No variants available for this item",
+    "add_variants": "Add Variants",
+    "collapse": "Collapse",
+    "expand": "Expand",
+    "view_variants": "View Variants",
+    "add_variant": "Add Variant",
+    "edit_item": "Edit Item",
+    "delete_item": "Delete Item",
+    "cta_upgrade": {
+      "title": "Add a CTA Upgrade",
+      "visibility": "Button visibility",
+      "type": "Button type",
+      "text": "Button text",
+      "link": "Button link",
+      "color": "Button color",
+      "text_color": "Text color",
+      "style": "Button style",
+      "show_photo": "Show my photo"
+    },
+    "lead_capture": {
+      "title": "Add Lead Capture Form",
+      "appearance": "Appearance",
+      "title_label": "Title",
+      "description_label": "Description",
+      "select_fields": "Select Fields",
+      "mandatory": "Mandatory",
+      "fields": {
+        "full_name": "Full Name",
+        "email": "Email Address",
+        "phone": "Phone Number"
+      },
+      "button": "CONTINUE",
+      "allow_skip": "Allow viewer to skip"
+    },
+    "thumbnail_upgrade": {
+      "title": "Choose Thumbnail Upgrade",
+      "static": "Static",
+      "animation": "Animation"
+    },
+    "video": {
+      "trim_instruction": "Trim your video using the handles and Split button. Merge with other videos by clicking the Add Clip button.",
+      "view_help": "View help article",
+      "edit_captions": "Edit Captions",
+      "insights": {
+        "title": "Engagement Insights",
+        "views": "Video Views",
+        "downloads": "Video Downloads",
+        "cta_clicks": "Call-to-Action Clicks",
+        "completion_rate": "Average Completion Rate",
+        "viewers": "viewers"
+      },
+      "transcription": {
+        "title": "Transcription",
+        "enable": "Enable transcriptions to enhance audience accessibility"
+      },
+      "comments": {
+        "count": "{{count}} Comments",
+        "leave": "Leave a comment"
+      },
+      "marketing": "Communicate better with Videos, GIFs, and Screenshots."
+    },
+    "seller": {
+      "store_management": "Store Management",
+      "revenue": "Revenue",
+      "store_image": "Store Image",
+      "total_sales": "Total Sales",
+      "pending": "Pending",
+      "success": "Success",
+      "order_identifier": "Order Identifier",
+      "order_value": "Order Value",
+      "shipment_items": "items",
+      "lifetime_orders": "Lifetime Orders",
+      "active_today": "Active Today",
+      "average_value": "Average Value",
+      "customer_profile": "Customer Profile",
+      "timestamp": "Timestamp",
+      "details": "Details",
+      "package_breakdown": "Package Breakdown: SKU & Manifest",
+      "order_items_selected": "Order items currently selected",
+      "update_status": "Update Status...",
+      "basic_information": "Basic Information",
+      "address": "Address",
+      "city": "City",
+      "pincode": "Pincode",
+      "business_hours": "Business Hours",
+      "mobile": "Mobile",
+      "email": "Email",
+      "store_images": "Store Images",
+      "manage_images": "Manage Images",
+      "store_logo": "Store Logo",
+      "store_banner": "Store Banner",
+      "carousel_images": "Carousel Images",
+      "gallery_images": "Gallery Images",
+      "store_status": "Store Status",
+      "verified": "Verified",
+      "no_logo": "No Logo",
+      "no_banner": "No Banner",
+      "logo_uploaded": "Logo uploaded",
+      "no_logo_uploaded": "No logo uploaded yet",
+      "banner_uploaded": "Banner uploaded",
+      "no_banner_uploaded": "No banner uploaded yet",
+      "no_carousel_uploaded": "No carousel images uploaded yet",
+      "no_gallery_uploaded": "No gallery images uploaded yet",
+      "rating": "Rating",
+      "reviews": "reviews",
+      "edit_store": "Edit Store",
+      "save_changes": "Save Changes",
+      "store_management_desc": "Manage your store profile and settings",
+      "orders_management": "Orders Management",
+      "orders_management_desc": "View and manage all orders across all vendors",
+      "export_csv": "Export CSV",
+      "refresh": "Refresh",
+      "view_by_vendor": "View by Vendor",
+      "export_all_invoices": "Export All Invoices PDF",
+      "quick_filters": "Quick Filters",
+      "show_advanced_filters": "Show Advanced Filters",
+      "hide_advanced_filters": "Hide Advanced Filters",
+      "search_orders_admin_placeholder": "Search orders, customer name, email, order number...",
+      "order_status_filter": "Order Status",
+      "payment_status_filter": "Payment Status",
+      "apply_filters": "Apply Filters",
+      "clear_all_filters": "Clear all filters",
+      "all_methods": "All Methods",
+      "sort_by": "Sort By",
+      "min_amount": "Min Amount",
+      "max_amount": "Max Amount",
+      "no_orders_found": "No orders found.",
+      "vendor": "vendor",
+      "vendors": "vendors",
+      "payment_method_filter": "Payment Method",
+      "items_per_page": "Items per page",
+      "previous": "Previous",
+      "next": "Next",
+      "showing": "Showing",
+      "to": "to",
+      "of": "of",
+      "results": "results"
+    }
+  }
+}

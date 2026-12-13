@@ -1,0 +1,273 @@
+{
+  "vendorTypes": {
+    "Retail": {
+      "core": {
+        "item": "ਉਤਪਾਦ",
+        "item_plural": "ਉਤਪਾਦ",
+        "item_option": "ਵਰਿੰਟ",
+        "item_option_plural": "ਵਰਿੰਟ",
+        "order": "ਆਰਡਰ",
+        "order_plural": "ਆਰਡਰ",
+        "order_action_create": "ਆਰਡਰ ਬਣਾਓ",
+        "order_action_view": "ਆਰਡਰ ਦੇਖੋ"
+      },
+      "actions": {
+        "add_item_new": "ਉਤਪਾਦ ਜੋੜੋ (ਨਵਾਂ)",
+        "add_item_modal": "ਉਤਪਾਦ ਜੋੜੋ (ਮੋਡਲ)",
+        "search_placeholder": "ਉਤਪਾਦ ਖੋਜੋ..."
+      }
+    },
+    "Hotel": {
+      "core": {
+        "item": "ਕਮਰਾ",
+        "item_plural": "ਕਮਰੇ",
+        "item_option": "ਕਮਰਾ ਵਿਕਲਪ",
+        "item_option_plural": "ਕਮਰਾ ਵਿਕਲਪ",
+        "order": "ਬੁਕਿੰਗ",
+        "order_plural": "ਬੁਕਿੰਗ",
+        "order_action_create": "ਬੁਕਿੰਗ ਬਣਾਓ",
+        "order_action_view": "ਬੁਕਿੰਗ ਦੇਖੋ"
+      },
+      "actions": {
+        "add_item_new": "ਕਮਰਾ ਜੋੜੋ (ਨਵਾਂ)",
+        "add_item_modal": "ਕਮਰਾ ਜੋੜੋ (ਮੋਡਲ)",
+        "search_placeholder": "ਕਮਰੇ ਖੋਜੋ..."
+      }
+    },
+    "Buffet": {
+      "core": {
+        "item": "ਬੁਫੇ",
+        "item_plural": "ਬੁਫੇ",
+        "item_option": "ਬੁਫੇ ਵਿਕਲਪ",
+        "item_option_plural": "ਬੁਫੇ ਵਿਕਲਪ",
+        "order": "ਬੁਕਿੰਗ",
+        "order_plural": "ਬੁਕਿੰਗ",
+        "order_action_create": "ਬੁਫੇ ਬੁਕਿੰਗ ਬਣਾਓ",
+        "order_action_view": "ਬੁਫੇ ਬੁਕਿੰਗ ਦੇਖੋ"
+      },
+      "actions": {
+        "add_item_new": "ਬੁਫੇ ਜੋੜੋ (ਨਵਾਂ)",
+        "add_item_modal": "ਬੁਫੇ ਜੋੜੋ (ਮੋਡਲ)",
+        "search_placeholder": "ਬੁਫੇ ਖੋਜੋ..."
+      }
+    },
+    "Movies": {
+      "core": {
+        "item": "ਸ਼ੋਅ",
+        "item_plural": "ਸ਼ੋਅ",
+        "item_option": "ਸੀਟ ਦੀ ਕਿਸਮ",
+        "item_option_plural": "ਸੀਟ ਦੀਆਂ ਕਿਸਮਾਂ",
+        "order": "ਬੁਕਿੰਗ",
+        "order_plural": "ਬੁਕਿੰਗ",
+        "order_action_create": "ਬੁਕਿੰਗ ਬਣਾਓ",
+        "order_action_view": "ਬੁਕਿੰਗ ਦੇਖੋ"
+      },
+      "actions": {
+        "add_item_new": "ਸ਼ੋਅ ਜੋੜੋ (ਨਵਾਂ)",
+        "add_item_modal": "ਸ਼ੋਅ ਜੋੜੋ (ਮੋਡਲ)",
+        "search_placeholder": "ਸ਼ੋਅ ਖੋਜੋ..."
+      }
+    },
+    "Event": {
+      "core": {
+        "item": "ਸਮਾਗਮ",
+        "item_plural": "ਸਮਾਗਮ",
+        "item_option": "ਟਿਕਟ ਦੀ ਕਿਸਮ",
+        "item_option_plural": "ਟਿਕਟ ਦੀਆਂ ਕਿਸਮਾਂ",
+        "order": "ਬੁਕਿੰਗ",
+        "order_plural": "ਬੁਕਿੰਗ",
+        "order_action_create": "ਬੁਕਿੰਗ ਬਣਾਓ",
+        "order_action_view": "ਬੁਕਿੰਗ ਦੇਖੋ"
+      },
+      "actions": {
+        "add_item_new": "ਸਮਾਗਮ ਜੋੜੋ (ਨਵਾਂ)",
+        "add_item_modal": "ਸਮਾਗਮ ਜੋੜੋ (ਮੋਡਲ)",
+        "search_placeholder": "ਸਮਾਗਮ ਖੋਜੋ..."
+      }
+    }
+  },
+  "ui": {
+    "dashboard": "ਡੈਸ਼ਬੋਰਡ",
+    "categories": "ਸ਼੍ਰੇਣੀਆਂ",
+    "subcategories": "ਉਪ-ਸ਼੍ਰੇਣੀਆਂ",
+    "brands": "ਬ੍ਰਾਂਡ",
+    "vendors": "ਵਿਕਰੇਤਾ",
+    "customers": "ਗਾਹਕ",
+    "payouts": "ਭੁਗਤਾਨ",
+    "wishlist": "ਵਿਸ਼ਲਿਸਟ",
+    "vouchers": "ਵਾਊਚਰ",
+    "fcm": "FCM ਮੈਸੇਜਿੰਗ",
+    "advertising": "ਵਿਗਿਆਪਨ",
+    "analytics": "ਵਿਸ਼ਲੇਸ਼ਣ",
+    "settings": "ਸੈਟਿੰਗਾਂ",
+    "discounts": "ਛੋਟਾਂ",
+    "debug": "ਡਿਬਗ",
+    "logout": "ਲਾਗ ਆਉਟ",
+    "bulk_upload": "ਥੋਕ ਅੱਪਲੋਡ",
+    "bulk_actions": "ਥੋਕ ਕਾਰਵਾਈਆਂ",
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ",
+    "loading_items": "ਆਈਟਮਾਂ ਲੋਡ ਹੋ ਰਹੀਆਂ ਹਨ...",
+    "no_items_found": "ਕੋਈ ਆਈਟਮ ਨਹੀਂ ਮਿਲੀ",
+    "adjust_filters": "ਆਪਣੇ ਫਿਲਟਰ ਜਾਂ ਖੋਜ ਸ਼ਬਦ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "get_started": "ਆਪਣੀ ਪਹਿਲੀ ਜੋੜ ਕੇ ਸ਼ੁਰੂ ਕਰੋ",
+    "add_first": "ਆਪਣੀ ਪਹਿਲੀ ਜੋੜੋ",
+    "all_categories": "ਸਾਰੀਆਂ ਸ਼੍ਰੇਣੀਆਂ",
+    "all_subcategories": "ਸਾਰੀਆਂ ਉਪਸ਼੍ਰੇਣੀਆਂ",
+    "all_vendors": "ਸਾਰੇ ਵਿਕਰੇਤਾ",
+    "all_status": "ਸਾਰੀ ਸਥਿਤੀ",
+    "all_types": "ਸਾਰੀਆਂ ਕਿਸਮਾਂ",
+    "status_active": "ਸਰਗਰਮ",
+    "status_inactive": "ਗੈਰ-ਸਰਗਰਮ",
+    "status_draft": "ਡਰਾਫਟ",
+    "status_pending": "ਬਕਾਇਆ",
+    "clear_filters": "ਸਾਰੇ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ",
+    "stock": "ਸਟਾਕ",
+    "item_details": "ਆਈਟਮ ਵੇਰਵੇ",
+    "item_attributes": "ਆਈਟਮ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ",
+    "created": "ਬਣਾਇਆ ਗਿਆ",
+    "updated": "ਅੱਪਡੇਟ ਕੀਤਾ ਗਿਆ",
+    "warranty": "ਵਾਰੰਟੀ",
+    "return_policy": "ਵਾਪਸੀ ਨੀਤੀ",
+    "days": "ਦਿਨ",
+    "not_allowed": "ਇਜਾਜ਼ਤ ਨਹੀਂ",
+    "no_variants": "ਕੋਈ ਵੇਰੀਐਂਟ ਉਪਲਬਧ ਨਹੀਂ",
+    "no_variants_for_item": "ਇਸ ਆਈਟਮ ਲਈ ਕੋਈ ਵੇਰੀਐਂਟ ਉਪਲਬਧ ਨਹੀਂ",
+    "add_variants": "ਵੇਰੀਐਂਟ ਜੋੜੋ",
+    "collapse": "ਸੰਕੁਚਿਤ ਕਰੋ",
+    "expand": "ਫੈਲਾਓ",
+    "view_variants": "ਵੇਰੀਐਂਟ ਦੇਖੋ",
+    "add_variant": "ਵੇਰੀਐਂਟ ਜੋੜੋ",
+    "edit_item": "ਸੰਪਾਦਿਤ ਕਰੋ",
+    "delete_item": "ਮਿਟਾਓ",
+    "cta_upgrade": {
+      "title": "CTA ਅੱਪਗ੍ਰੇਡ ਜੋੜੋ",
+      "visibility": "ਬਟਨ ਦੀ ਦਿੱਖ",
+      "type": "ਬਟਨ ਦੀ ਕਿਸਮ",
+      "text": "ਬਟਨ ਟੈਕਸਟ",
+      "link": "ਬਟਨ ਲਿੰਕ",
+      "color": "ਬਟਨ ਦਾ ਰੰਗ",
+      "text_color": "ਟੈਕਸਟ ਦਾ ਰੰਗ",
+      "style": "ਬਟਨ ਸਟਾਈਲ",
+      "show_photo": "ਮੇਰੀ ਫੋਟੋ ਦਿਖਾਓ"
+    },
+    "lead_capture": {
+      "title": "ਲੀਡ ਕੈਪਚਰ ਫਾਰਮ ਜੋੜੋ",
+      "appearance": "ਦਿੱਖ",
+      "title_label": "ਸਿਰਲੇਖ",
+      "description_label": "ਵੇਰਵਾ",
+      "select_fields": "ਖੇਤਰ ਚੁਣੋ",
+      "mandatory": "ਲਾਜ਼ਮੀ",
+      "fields": {
+        "full_name": "ਪੂਰਾ ਨਾਮ",
+        "email": "ਈਮੇਲ ਪਤਾ",
+        "phone": "ਫੋਨ ਨੰਬਰ"
+      },
+      "button": "ਜਾਰੀ ਰੱਖੋ",
+      "allow_skip": "ਦਰਸ਼ਕ ਨੂੰ ਛੱਡਣ ਦੀ ਆਗਿਆ ਦਿਓ"
+    },
+    "thumbnail_upgrade": {
+      "title": "ਥੰਬਨੇਲ ਅੱਪਗ੍ਰੇਡ ਚੁਣੋ",
+      "static": "ਸਥਿਰ",
+      "animation": "ਐਨੀਮੇਸ਼ਨ"
+    },
+    "video": {
+      "trim_instruction": "ਹੈਂਡਲਸ ਅਤੇ ਸਪਲਿਟ ਬਟਨ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਆਪਣੀ ਵੀਡੀਓ ਟ੍ਰਿਮ ਕਰੋ। ਹੋਰ ਵੀਡੀਓਜ਼ ਨਾਲ ਮਿਲਾਉਣ ਲਈ ਐਡ ਕਲਿੱਪ ਬਟਨ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
+      "view_help": "ਸਹਾਇਤਾ ਲੇਖ ਦੇਖੋ",
+      "edit_captions": "ਕੈਪਸ਼ਨ ਸੰਪਾਦਿਤ ਕਰੋ",
+      "insights": {
+        "title": "ਰੁਝੇਵੇਂ ਦੀ ਜਾਣਕਾਰੀ",
+        "views": "ਵੀਡੀਓ ਵਿਯੂਜ਼",
+        "downloads": "ਵੀਡੀਓ ਡਾਊਨਲੋਡ",
+        "cta_clicks": "ਕਾਲ-ਟੂ-ਐਕਸ਼ਨ ਕਲਿੱਕ",
+        "completion_rate": "ਔਸਤ ਪੂਰਤੀ ਦਰ",
+        "viewers": "ਦਰਸ਼ਕ"
+      },
+      "transcription": {
+        "title": "ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ",
+        "enable": "ਦਰਸ਼ਕਾਂ ਦੀ ਪਹੁੰਚ ਵਧਾਉਣ ਲਈ ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ ਨੂੰ ਚਾਲੂ ਕਰੋ"
+      },
+      "comments": {
+        "count": "{{count}} ਟਿੱਪਣੀਆਂ",
+        "leave": "ਇੱਕ ਟਿੱਪਣੀ ਛੱਡੋ"
+      },
+      "marketing": "ਵੀਡੀਓ, GIFs ਅਤੇ ਸਕ੍ਰੀਨਸ਼ੌਟਸ ਨਾਲ ਬਿਹਤਰ ਸੰਚਾਰ ਕਰੋ।"
+    },
+    "seller": {
+      "store_management": "ਸਟੋਰ ਪ੍ਰਬੰਧਨ",
+      "revenue": "ਆਮਦਨ",
+      "store_image": "ਸਟੋਰ ਚਿੱਤਰ",
+      "total_sales": "ਕੁੱਲ ਵਿਕਰੀ",
+      "pending": "ਬਾਕੀ",
+      "success": "ਸਫਲ",
+      "order_identifier": "ਆਰਡਰ ਪਛਾਣਕਰਤਾ",
+      "order_value": "ਆਰਡਰ ਦਾ ਮੁੱਲ",
+      "shipment_items": "ਆਈਟਮਾਂ",
+      "lifetime_orders": "ਕੁੱਲ ਆਰਡਰ",
+      "active_today": "ਅੱਜ ਸਰਗਰਮ",
+      "average_value": "ਔਸਤ ਮੁੱਲ",
+      "customer_profile": "ਗਾਹਕ ਪ੍ਰੋਫਾਈਲ",
+      "timestamp": "ਟਾਈਮਸਟੈਂਪ",
+      "details": "ਵੇਰਵੇ",
+      "package_breakdown": "ਪੈਕੇਜ ਬ੍ਰੇਕਡਾਊਨ: SKU ਅਤੇ ਮੈਨੀਫੈਸਟ",
+      "order_items_selected": "ਆਰਡਰ ਆਈਟਮਾਂ ਵਰਤਮਾਨ ਵਿੱਚ ਚੁਣੀਆਂ ਗਈਆਂ",
+      "update_status": "ਸਥਿਤੀ ਅੱਪਡੇਟ ਕਰੋ...",
+      "basic_information": "ਮੁਢਲੀ ਜਾਣਕਾਰੀ",
+      "address": "ਪਤਾ",
+      "city": "ਸ਼ਹਿਰ",
+      "pincode": "ਪਿੰਨ ਕੋਡ",
+      "business_hours": "ਕਾਰੋਬਾਰੀ ਘੰਟੇ",
+      "mobile": "ਮੋਬਾਈਲ",
+      "email": "ਈਮੇਲ",
+      "store_images": "ਸਟੋਰ ਚਿੱਤਰ",
+      "manage_images": "ਚਿੱਤਰ ਪ੍ਰਬੰਧਿਤ ਕਰੋ",
+      "store_logo": "ਸਟੋਰ ਲੋਗੋ",
+      "store_banner": "ਸਟੋਰ ਬੈਨਰ",
+      "carousel_images": "ਕੈਰੋਸਲ ਚਿੱਤਰ",
+      "gallery_images": "ਗੈਲਰੀ ਚਿੱਤਰ",
+      "store_status": "ਸਟੋਰ ਦੀ ਸਥਿਤੀ",
+      "verified": "ਪ੍ਰਮਾਣਿਤ",
+      "no_logo": "ਕੋਈ ਲੋਗੋ ਨਹੀਂ",
+      "no_banner": "ਕੋਈ ਬੈਨਰ ਨਹੀਂ",
+      "logo_uploaded": "ਲੋਗੋ ਅੱਪਲੋਡ ਹੋ ਗਿਆ",
+      "no_logo_uploaded": "ਅਜੇ ਤੱਕ ਕੋਈ ਲੋਗੋ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ",
+      "banner_uploaded": "ਬੈਨਰ ਅੱਪਲੋਡ ਹੋ ਗਿਆ",
+      "no_banner_uploaded": "ਅਜੇ ਤੱਕ ਕੋਈ ਬੈਨਰ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ",
+      "no_carousel_uploaded": "ਅਜੇ ਤੱਕ ਕੋਈ ਕੈਰੋਸਲ ਚਿੱਤਰ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ",
+      "no_gallery_uploaded": "ਅਜੇ ਤੱਕ ਕੋਈ ਗੈਲਰੀ ਚਿੱਤਰ ਅੱਪਲੋਡ ਨਹੀਂ ਹੋਇਆ",
+      "rating": "ਰੇਟਿੰਗ",
+      "reviews": "ਸਮੀਖਿਆਵਾਂ",
+      "edit_store": "ਸਟੋਰ ਸੰਪਾਦਿਤ ਕਰੋ",
+      "save_changes": "ਤਬਦੀਲੀਆਂ ਸੁਰੱਖਿਅਤ ਕਰੋ",
+      "store_management_desc": "ਆਪਣੇ ਸਟੋਰ ਪ੍ਰੋਫਾਈਲ ਅਤੇ ਸੈਟਿੰਗਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ",
+      "orders_management": "ਆਰਡਰ ਪ੍ਰਬੰਧਨ",
+      "orders_management_desc": "ਸਾਰੇ ਵਿਕਰੇਤਾਵਾਂ ਦੇ ਸਾਰੇ ਆਰਡਰ ਦੇਖੋ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ",
+      "export_csv": "CSV ਨਿਰਯਾਤ ਕਰੋ",
+      "refresh": "ਰਿਫ੍ਰੈਸ਼",
+      "view_by_vendor": "ਵਿਕਰੇਤਾ ਦੁਆਰਾ ਦੇਖੋ",
+      "export_all_invoices": "ਸਾਰੇ ਇਨਵੌਇਸ PDF ਨਿਰਯਾਤ ਕਰੋ",
+      "quick_filters": "ਤੁਰੰਤ ਫਿਲਟਰ",
+      "show_advanced_filters": "ਉੱਨਤ ਫਿਲਟਰ ਦਿਖਾਓ",
+      "hide_advanced_filters": "ਉੱਨਤ ਫਿਲਟਰ ਛੁਪਾਓ",
+      "search_orders_admin_placeholder": "ਆਰਡਰ, ਗਾਹਕ ਦਾ ਨਾਮ, ਈਮੇਲ, ਆਰਡਰ ਨੰਬਰ ਖੋਜੋ...",
+      "order_status_filter": "ਆਰਡਰ ਦੀ ਸਥਿਤੀ",
+      "payment_status_filter": "ਭੁਗਤਾਨ ਦੀ ਸਥਿਤੀ",
+      "apply_filters": "ਫਿਲਟਰ ਲਾਗੂ ਕਰੋ",
+      "clear_all_filters": "ਸਾਰੇ ਫਿਲਟਰ ਸਾਫ਼ ਕਰੋ",
+      "all_methods": "ਸਾਰੇ ਤਰੀਕੇ",
+      "sort_by": "ਇਸ ਅਨੁਸਾਰ ਕ੍ਰਮਬੱਧ ਕਰੋ",
+      "min_amount": "ਘੱਟੋ-ਘੱਟ ਰਕਮ",
+      "max_amount": "ਵੱਧ ਤੋਂ ਵੱਧ ਰਕਮ",
+      "no_orders_found": "ਕੋਈ ਆਰਡਰ ਨਹੀਂ ਮਿਲਿਆ।",
+      "vendor": "ਵਿਕਰੇਤਾ",
+      "vendors": "ਵਿਕਰੇਤਾ",
+      "payment_method_filter": "ਭੁਗਤਾਨ ਦਾ ਤਰੀਕਾ",
+      "items_per_page": "ਪ੍ਰਤੀ ਪੰਨਾ ਆਈਟਮਾਂ",
+      "previous": "ਪਿਛਲਾ",
+      "next": "ਅਗਲਾ",
+      "showing": "ਦਿਖਾ ਰਿਹਾ ਹੈ",
+      "to": "ਤੋਂ",
+      "of": "ਦਾ",
+      "results": "ਨਤੀਜੇ"
+    }
+  }
+}

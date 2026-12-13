@@ -1,0 +1,273 @@
+{
+  "vendorTypes": {
+    "Retail": {
+      "core": {
+        "item": "ઉત્પાદન",
+        "item_plural": "ઉત્પાદનો",
+        "item_option": "વેરિઅન્ટ",
+        "item_option_plural": "વેરિઅન્ટ્સ",
+        "order": "ઓર્ડર",
+        "order_plural": "ઓર્ડર્સ",
+        "order_action_create": "ઓર્ડર બનાવો",
+        "order_action_view": "ઓર્ડર જુઓ"
+      },
+      "actions": {
+        "add_item_new": "ઉત્પાદન ઉમેરો (નવું)",
+        "add_item_modal": "ઉત્પાદન ઉમેરો (મોડલ)",
+        "search_placeholder": "ઉત્પાદનો શોધો..."
+      }
+    },
+    "Hotel": {
+      "core": {
+        "item": "રૂમ",
+        "item_plural": "રૂમ્સ",
+        "item_option": "રૂમ વિકલ્પ",
+        "item_option_plural": "રૂમ વિકલ્પો",
+        "order": "બુકિંગ",
+        "order_plural": "બુકિંગ્સ",
+        "order_action_create": "બુકિંગ બનાવો",
+        "order_action_view": "બુકિંગ જુઓ"
+      },
+      "actions": {
+        "add_item_new": "રૂમ ઉમેરો (નવો)",
+        "add_item_modal": "રૂમ ઉમેરો (મોડલ)",
+        "search_placeholder": "રૂમ્સ શોધો..."
+      }
+    },
+    "Buffet": {
+      "core": {
+        "item": "બુફે",
+        "item_plural": "બુફે",
+        "item_option": "બુફે વિકલ્પ",
+        "item_option_plural": "બુફે વિકલ્પો",
+        "order": "બુકિંગ",
+        "order_plural": "બુકિંગ્સ",
+        "order_action_create": "બુફે બુકિંગ બનાવો",
+        "order_action_view": "બુફે બુકિંગ જુઓ"
+      },
+      "actions": {
+        "add_item_new": "બુફે ઉમેરો (નવું)",
+        "add_item_modal": "બુફે ઉમેરો (મોડલ)",
+        "search_placeholder": "બુફે શોધો..."
+      }
+    },
+    "Movies": {
+      "core": {
+        "item": "શો",
+        "item_plural": "શો",
+        "item_option": "સીટ પ્રકાર",
+        "item_option_plural": "સીટ પ્રકારો",
+        "order": "બુકિંગ",
+        "order_plural": "બુકિંગ્સ",
+        "order_action_create": "બુકિંગ બનાવો",
+        "order_action_view": "બુકિંગ જુઓ"
+      },
+      "actions": {
+        "add_item_new": "શો ઉમેરો (નવો)",
+        "add_item_modal": "શો ઉમેરો (મોડલ)",
+        "search_placeholder": "શો શોધો..."
+      }
+    },
+    "Event": {
+      "core": {
+        "item": "ઇવેન્ટ",
+        "item_plural": "ઇવેન્ટ્સ",
+        "item_option": "ટિકિટ પ્રકાર",
+        "item_option_plural": "ટિકિટ પ્રકારો",
+        "order": "બુકિંગ",
+        "order_plural": "બુકિંગ્સ",
+        "order_action_create": "બુકિંગ બનાવો",
+        "order_action_view": "બુકિંગ જુઓ"
+      },
+      "actions": {
+        "add_item_new": "ઇવેન્ટ ઉમેરો (નવી)",
+        "add_item_modal": "ઇવેન્ટ ઉમેરો (મોડલ)",
+        "search_placeholder": "ઇવેન્ટ્સ શોધો..."
+      }
+    }
+  },
+  "ui": {
+    "dashboard": "ડેશબોર્ડ",
+    "categories": "શ્રેણીઓ",
+    "subcategories": "પેટાશ્રેણીઓ",
+    "brands": "બ્રાન્ડ્સ",
+    "vendors": "વિક્રેતાઓ",
+    "customers": "ગ્રાહકો",
+    "payouts": "ચુકવણીઓ",
+    "wishlist": "વિશલિસ્ટ",
+    "vouchers": "વાઉચર",
+    "fcm": "FCM મેસેજિંગ",
+    "advertising": "જાહેરાત",
+    "analytics": "એનાલિટીક્સ",
+    "settings": "સેટિંગ્સ",
+    "discounts": "ડિસ્કાઉન્ટ",
+    "debug": "ડીબગ",
+    "logout": "લોગ આઉટ",
+    "bulk_upload": "જથ્થાબંધ અપલોડ",
+    "bulk_actions": "જથ્થાબંધ ક્રિયાઓ",
+    "loading": "લોડ થઈ રહ્યું છે",
+    "loading_items": "વસ્તુઓ લોડ થઈ રહી છે...",
+    "no_items_found": "કોઈ વસ્તુઓ મળી નથી",
+    "adjust_filters": "તમારા ફિલ્ટર્સ અથવા શોધ શબ્દને સમાયોજિત કરવાનો પ્રયાસ કરો.",
+    "get_started": "તમારી પ્રથમ ઉમેરીને પ્રારંભ કરો",
+    "add_first": "તમારી પ્રથમ ઉમેરો",
+    "all_categories": "બધી શ્રેણીઓ",
+    "all_subcategories": "બધી પેટાશ્રેણીઓ",
+    "all_vendors": "બધા વિક્રેતાઓ",
+    "all_status": "બધી સ્થિતિ",
+    "all_types": "બધા પ્રકારો",
+    "status_active": "સક્રિય",
+    "status_inactive": "નિષ્ક્રિય",
+    "status_draft": "ડ્રાફ્ટ",
+    "status_pending": "બાકી",
+    "clear_filters": "બધા ફિલ્ટર્સ સાફ કરો",
+    "stock": "સ્ટોક",
+    "item_details": "આઇટમ વિગતો",
+    "item_attributes": "આઇટમ વિશેષતાઓ",
+    "created": "બનાવવામાં આવ્યું",
+    "updated": "અપડેટ કરવામાં આવ્યું",
+    "warranty": "વોરંટી",
+    "return_policy": "વળતર નીતિ",
+    "days": "દિવસો",
+    "not_allowed": "પરવાનગી નથી",
+    "no_variants": "કોઈ વેરિઅન્ટ ઉપલબ્ધ નથી",
+    "no_variants_for_item": "આ આઇટમ માટે કોઈ વેરિઅન્ટ ઉપલબ્ધ નથી",
+    "add_variants": "વેરિઅન્ટ ઉમેરો",
+    "collapse": "સંકોચો",
+    "expand": "વિસ્તૃત કરો",
+    "view_variants": "વેરિઅન્ટ જુઓ",
+    "add_variant": "વેરિઅન્ટ ઉમેરો",
+    "edit_item": "સંપાદિત કરો",
+    "delete_item": "કાઢી નાખો",
+    "cta_upgrade": {
+      "title": "CTA અપગ્રેડ ઉમેરો",
+      "visibility": "બટન દૃશ્યતા",
+      "type": "બટન પ્રકાર",
+      "text": "બટન ટેક્સ્ટ",
+      "link": "બટન લિંક",
+      "color": "બટન રંગ",
+      "text_color": "ટેક્સ્ટ રંગ",
+      "style": "બટન શૈલી",
+      "show_photo": "મારો ફોટો બતાવો"
+    },
+    "lead_capture": {
+      "title": "લીડ કેપ્ચર ફોર્મ ઉમેરો",
+      "appearance": "દેખાવ",
+      "title_label": "શીર્ષક",
+      "description_label": "વર્ણન",
+      "select_fields": "ક્ષેત્રો પસંદ કરો",
+      "mandatory": "ફરજિયાત",
+      "fields": {
+        "full_name": "પૂરું નામ",
+        "email": "ઇમેઇલ સરનામું",
+        "phone": "ફોન નંબર"
+      },
+      "button": "ચાલુ રાખો",
+      "allow_skip": "દર્શકને છોડી દેવાની મંજૂરી આપો"
+    },
+    "thumbnail_upgrade": {
+      "title": "થંબનેલ અપગ્રેડ પસંદ કરો",
+      "static": "સ્થિર",
+      "animation": "એનિમેશન"
+    },
+    "video": {
+      "trim_instruction": "હેન્ડલ્સ અને સ્પ્લિટ બટનનો ઉપયોગ કરીને તમારી વિડિઓ ટ્રિમ કરો. એડ ક્લિપ બટન પર ક્લિક કરીને અન્ય વિડિઓઝ સાથે મર્જ કરો.",
+      "view_help": "મદદ લેખ જુઓ",
+      "edit_captions": "કેપ્શન્સ સંપાદિત કરો",
+      "insights": {
+        "title": "સગાઈની આંતરદૃષ્ટિ",
+        "views": "વિડિઓ જોવાયા",
+        "downloads": "વિડિઓ ડાઉનલોડ્સ",
+        "cta_clicks": "કોલ-ટુ-એક્શન ક્લિક્સ",
+        "completion_rate": "સરેરાશ પૂર્ણતા દર",
+        "viewers": "દર્શકો"
+      },
+      "transcription": {
+        "title": "ટ્રાન્સક્રિપ્શન",
+        "enable": "દર્શકોની સુલભતા વધારવા માટે ટ્રાન્સક્રિપ્શન સક્ષમ કરો"
+      },
+      "comments": {
+        "count": "{{count}} ટિપ્પણીઓ",
+        "leave": "ટિપ્પણી મૂકો"
+      },
+      "marketing": "વિડિઓઝ, GIFs અને સ્ક્રીનશૉટ્સ સાથે વધુ સારી રીતે વાતચીત કરો."
+    },
+    "seller": {
+      "store_management": "સ્ટોર મેનેજમેન્ટ",
+      "revenue": "મહેસૂલ",
+      "store_image": "સ્ટોર ઇમેજ",
+      "total_sales": "કુલ વેચાણ",
+      "pending": "બાકી",
+      "success": "સફળ",
+      "order_identifier": "ઓર્ડર ઓળખકર્તા",
+      "order_value": "ઓર્ડર મૂલ્ય",
+      "shipment_items": "વસ્તુઓ",
+      "lifetime_orders": "આજીવન ઓર્ડર્સ",
+      "active_today": "આજે સક્રિય",
+      "average_value": "સરેરાશ મૂલ્ય",
+      "customer_profile": "ગ્રાહક પ્રોફાઇલ",
+      "timestamp": "ટાઇમસ્ટેમ્પ",
+      "details": "વિગતો",
+      "package_breakdown": "પેકેજ બ્રેકડાઉન: SKU અને મેનિફેસ્ટ",
+      "order_items_selected": "ઓર્ડરની વસ્તુઓ હાલમાં પસંદ કરેલી છે",
+      "update_status": "સ્થિતિ અપડેટ કરો...",
+      "basic_information": "મૂળભૂત માહિતી",
+      "address": "સરનામું",
+      "city": "શહેર",
+      "pincode": "પિનકોડ",
+      "business_hours": "વ્યવસાયના કલાકો",
+      "mobile": "મોબાઇલ",
+      "email": "ઇમેઇલ",
+      "store_images": "સ્ટોર ઇમેજ",
+      "manage_images": "ઇમેજ મેનેજ કરો",
+      "store_logo": "સ્ટોર લોગો",
+      "store_banner": "સ્ટોર બેનર",
+      "carousel_images": "કેરોયુઝલ ઇમેજ",
+      "gallery_images": "ગેલેરી ઇમેજ",
+      "store_status": "સ્ટોર સ્થિતિ",
+      "verified": "ચકાસાયેલ",
+      "no_logo": "કોઈ લોગો નથી",
+      "no_banner": "કોઈ બેનર નથી",
+      "logo_uploaded": "લોગો અપલોડ થયો",
+      "no_logo_uploaded": "હજુ સુધી કોઈ લોગો અપલોડ થયો નથી",
+      "banner_uploaded": "બેનર અપલોડ થયું",
+      "no_banner_uploaded": "હજુ સુધી કોઈ બેનર અપલોડ થયું નથી",
+      "no_carousel_uploaded": "હજુ સુધી કોઈ કેરોયુઝલ ઇમેજ અપલોડ થઈ નથી",
+      "no_gallery_uploaded": "હજુ સુધી કોઈ ગેલેરી ઇમેજ અપલોડ થઈ નથી",
+      "rating": "રેટિંગ",
+      "reviews": "સમીક્ષાઓ",
+      "edit_store": "સ્ટોર સંપાદિત કરો",
+      "save_changes": "ફેરફારો સાચવો",
+      "store_management_desc": "તમારા સ્ટોર પ્રોફાઇલ અને સેટિંગ્સનું સંચાલન કરો",
+      "orders_management": "ઓર્ડર મેનેજમેન્ટ",
+      "orders_management_desc": "તમામ વિક્રેતાઓના તમામ ઓર્ડર જુઓ અને મેનેજ કરો",
+      "export_csv": "CSV નિકાસ કરો",
+      "refresh": "રિફ્રેશ",
+      "view_by_vendor": "વિક્રેતા દ્વારા જુઓ",
+      "export_all_invoices": "તમામ ઇનવોઇસ PDF નિકાસ કરો",
+      "quick_filters": "ઝડપી ફિલ્ટર્સ",
+      "show_advanced_filters": "અદ્યતન ફિલ્ટર્સ બતાવો",
+      "hide_advanced_filters": "અદ્યતન ફિલ્ટર્સ છુપાવો",
+      "search_orders_admin_placeholder": "ઓર્ડર, ગ્રાહકનું નામ, ઇમેઇલ, ઓર્ડર નંબર શોધો...",
+      "order_status_filter": "ઓર્ડર સ્થિતિ",
+      "payment_status_filter": "ચુકવણી સ્થિતિ",
+      "apply_filters": "ફિલ્ટર્સ લાગુ કરો",
+      "clear_all_filters": "તમામ ફિલ્ટર્સ સાફ કરો",
+      "all_methods": "તમામ પદ્ધતિઓ",
+      "sort_by": "ક્રમમાં ગોઠવો",
+      "min_amount": "ન્યૂનતમ રકમ",
+      "max_amount": "મહત્તમ રકમ",
+      "no_orders_found": "કોઈ ઓર્ડર મળ્યા નથી.",
+      "vendor": "વિક્રેતા",
+      "vendors": "વિક્રેતાઓ",
+      "payment_method_filter": "ચુકવણી પદ્ધતિ",
+      "items_per_page": "પૃષ્ઠ દીઠ વસ્તુઓ",
+      "previous": "પાછલું",
+      "next": "આગળ",
+      "showing": "બતાવી રહ્યું છે",
+      "to": "થી",
+      "of": "ના",
+      "results": "પરિણામો"
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "vendorTypes": {
+    "Retail": {
+      "core": {
+        "item": "उत्पाद",
+        "item_plural": "उत्पाद",
+        "item_option": "वेरिएंट",
+        "item_option_plural": "वेरिएंट",
+        "order": "आदेश",
+        "order_plural": "आदेश",
+        "order_action_create": "आदेश बनाएँ",
+        "order_action_view": "आदेश देखें"
+      },
+      "actions": {
+        "add_item_new": "उत्पाद जोड़ें (नया)",
+        "add_item_modal": "उत्पाद जोड़ें (मोडल)",
+        "search_placeholder": "उत्पाद खोजें..."
+      }
+    },
+    "Hotel": {
+      "core": {
+        "item": "कमरा",
+        "item_plural": "कमरे",
+        "item_option": "कमरा विकल्प",
+        "item_option_plural": "कमरा विकल्प",
+        "order": "बुकिंग",
+        "order_plural": "बुकिंग",
+        "order_action_create": "बुकिंग बनाएँ",
+        "order_action_view": "बुकिंग देखें"
+      },
+      "actions": {
+        "add_item_new": "कमरा जोड़ें (नया)",
+        "add_item_modal": "कमरा जोड़ें (मोडल)",
+        "search_placeholder": "कमरे खोजें..."
+      }
+    },
+    "Buffet": {
+      "core": {
+        "item": "बुफे",
+        "item_plural": "बुफे",
+        "item_option": "बुफे विकल्प",
+        "item_option_plural": "बुफे विकल्प",
+        "order": "बुकिंग",
+        "order_plural": "बुकिंग",
+        "order_action_create": "बुफे बुकिंग बनाएँ",
+        "order_action_view": "बुफे बुकिंग देखें"
+      },
+      "actions": {
+        "add_item_new": "बुफे जोड़ें (नया)",
+        "add_item_modal": "बुफे जोड़ें (मोडल)",
+        "search_placeholder": "बुफे खोजें..."
+      }
+    },
+    "Movies": {
+      "core": {
+        "item": "शो",
+        "item_plural": "शो",
+        "item_option": "सीट का प्रकार",
+        "item_option_plural": "सीट के प्रकार",
+        "order": "बुकिंग",
+        "order_plural": "बुकिंग",
+        "order_action_create": "बुकिंग बनाएँ",
+        "order_action_view": "बुकिंग देखें"
+      },
+      "actions": {
+        "add_item_new": "शो जोड़ें (नया)",
+        "add_item_modal": "शो जोड़ें (मोडल)",
+        "search_placeholder": "शो खोजें..."
+      }
+    },
+    "Event": {
+      "core": {
+        "item": "कार्यक्रम",
+        "item_plural": "कार्यक्रम",
+        "item_option": "टिकट का प्रकार",
+        "item_option_plural": "टिकट के प्रकार",
+        "order": "बुकिंग",
+        "order_plural": "बुकिंग",
+        "order_action_create": "बुकिंग बनाएँ",
+        "order_action_view": "बुकिंग देखें"
+      },
+      "actions": {
+        "add_item_new": "कार्यक्रम जोड़ें (नया)",
+        "add_item_modal": "कार्यक्रम जोड़ें (मोडल)",
+        "search_placeholder": "कार्यक्रम खोजें..."
+      }
+    }
+  },
+  "ui": {
+    "dashboard": "डैशबोर्ड",
+    "categories": "श्रेणियां",
+    "subcategories": "उपश्रेणियां",
+    "brands": "ब्रांड",
+    "vendors": "विक्रेता",
+    "customers": "ग्राहक",
+    "payouts": "भुगतान",
+    "wishlist": "विशलिस्ट",
+    "vouchers": "वाउचर",
+    "fcm": "एफसीएम मैसेजिंग",
+    "advertising": "विज्ञापन",
+    "analytics": "एनालिटिक्स",
+    "settings": "सेटिंग्स",
+    "discounts": "छूट",
+    "debug": "डिबग",
+    "logout": "लॉग आउट",
+    "bulk_upload": "थोक अपलोड",
+    "bulk_actions": "थोक क्रियाएँ",
+    "loading": "लोड हो रहा है",
+    "loading_items": "आइटम लोड हो रहे हैं...",
+    "no_items_found": "कोई आइटम नहीं मिला",
+    "adjust_filters": "अपने फ़िल्टर या खोज शब्द को समायोजित करने का प्रयास करें।",
+    "get_started": "अपना पहला जोड़कर प्रारंभ करें",
+    "add_first": "अपना पहला जोड़ें",
+    "all_categories": "सभी श्रेणियां",
+    "all_subcategories": "सभी उपश्रेणियां",
+    "all_vendors": "सभी विक्रेता",
+    "all_status": "सभी स्थितियां",
+    "all_types": "सभी प्रकार",
+    "status_active": "सक्रिय",
+    "status_inactive": "निष्क्रिय",
+    "status_draft": "ड्राफ्ट",
+    "status_pending": "लंबित",
+    "clear_filters": "सभी फ़िल्टर साफ़ करें",
+    "stock": "स्टॉक",
+    "item_details": "आइटम विवरण",
+    "item_attributes": "आइटम विशेषताएँ",
+    "created": "बनाया गया",
+    "updated": "अद्यतन किया गया",
+    "warranty": "वारंटी",
+    "return_policy": "वापसी नीति",
+    "days": "दिन",
+    "not_allowed": "अनुमति नहीं है",
+    "no_variants": "कोई वेरिएंट उपलब्ध नहीं",
+    "no_variants_for_item": "इस आइटम के लिए कोई वेरिएंट उपलब्ध नहीं",
+    "add_variants": "वेरिएंट जोड़ें",
+    "collapse": "संक्षिप्त करें",
+    "expand": "विस्तार करें",
+    "view_variants": "वेरिएंट देखें",
+    "add_variant": "वेरिएंट जोड़ें",
+    "edit_item": "संपादित करें",
+    "delete_item": "हटाएं",
+    "cta_upgrade": {
+      "title": "सीटीए अपग्रेड जोड़ें",
+      "visibility": "बटन दृश्यता",
+      "type": "बटन प्रकार",
+      "text": "बटन टेक्स्ट",
+      "link": "बटन लिंक",
+      "color": "बटन रंग",
+      "text_color": "टेक्स्ट रंग",
+      "style": "बटन स्टाइल",
+      "show_photo": "मेरी फोटो दिखाएं"
+    },
+    "lead_capture": {
+      "title": "लीड कैप्चर फॉर्म जोड़ें",
+      "appearance": "दिखावट",
+      "title_label": "शीर्षक",
+      "description_label": "विवरण",
+      "select_fields": "क्षेत्र चुनें",
+      "mandatory": "अनिवार्य",
+      "fields": {
+        "full_name": "पूरा नाम",
+        "email": "ईमेल पता",
+        "phone": "फ़ोन नंबर"
+      },
+      "button": "जारी रखें",
+      "allow_skip": "दर्शक को छोड़ने की अनुमति दें"
+    },
+    "thumbnail_upgrade": {
+      "title": "थंबनेल अपग्रेड चुनें",
+      "static": "स्थिर",
+      "animation": "एनीमेशन"
+    },
+    "video": {
+      "trim_instruction": "हैंडल और स्प्लिट बटन का उपयोग करके अपने वीडियो को ट्रिम करें। एड क्लिप बटन पर क्लिक करके अन्य वीडियो के साथ मर्ज करें।",
+      "view_help": "सहायता लेख देखें",
+      "edit_captions": "कैप्शन संपादित करें",
+      "insights": {
+        "title": "जुड़ाव अंतर्दृष्टि",
+        "views": "वीडियो दृश्य",
+        "downloads": "वीडियो डाउनलोड",
+        "cta_clicks": "कॉल-टू-एक्शन क्लिक",
+        "completion_rate": "औसत पूर्णता दर",
+        "viewers": "दर्शक"
+      },
+      "transcription": {
+        "title": "ट्रांसक्रिप्शन",
+        "enable": "दर्शकों की पहुंच बढ़ाने के लिए ट्रांसक्रिप्शन सक्षम करें"
+      },
+      "comments": {
+        "count": "{{count}} टिप्पणियाँ",
+        "leave": "एक टिप्पणी छोड़ें"
+      },
+      "marketing": "वीडियो, जीआईएफ और स्क्रीनशॉट के साथ बेहतर संवाद करें।"
+    },
+    "seller": {
+      "store_management": "स्टोर प्रबंधन",
+      "revenue": "राजस्व",
+      "store_image": "स्टोर इमेज",
+      "total_sales": "कुल बिक्री",
+      "pending": "लंबित",
+      "success": "सफल",
+      "order_identifier": "ऑर्डर पहचानकर्ता",
+      "order_value": "ऑर्डर मूल्य",
+      "shipment_items": "आइटम",
+      "lifetime_orders": "कुल ऑर्डर",
+      "active_today": "आज सक्रिय",
+      "average_value": "औसत मूल्य",
+      "customer_profile": "ग्राहक प्रोफाइल",
+      "timestamp": "टाइमस्टैम्प",
+      "details": "विवरण",
+      "package_breakdown": "पैकेज ब्रेकडाउन: एसकेयू और मेनिफेस्ट",
+      "order_items_selected": "ऑर्डर आइटम वर्तमान में चयनित",
+      "update_status": "स्थिति अपडेट करें...",
+      "basic_information": "बुनियादी जानकारी",
+      "address": "पता",
+      "city": "शहर",
+      "pincode": "पिनकोड",
+      "business_hours": "कार्य के घंटे",
+      "mobile": "मोबाइल",
+      "email": "ईमेल",
+      "store_images": "स्टोर इमेज",
+      "manage_images": "इमेज प्रबंधित करें",
+      "store_logo": "स्टोर लोगो",
+      "store_banner": "स्टोर बैनर",
+      "carousel_images": "हिंडोला इमेज",
+      "gallery_images": "गैलरी इमेज",
+      "store_status": "स्टोर की स्थिति",
+      "verified": "सत्यापित",
+      "no_logo": "लोगो नहीं",
+      "no_banner": "बैनर नहीं",
+      "logo_uploaded": "लोगो अपलोड किया गया",
+      "no_logo_uploaded": "अभी तक कोई लोगो अपलोड नहीं किया गया है",
+      "banner_uploaded": "बैनर अपलोड किया गया",
+      "no_banner_uploaded": "अभी तक कोई बैनर अपलोड नहीं किया गया है",
+      "no_carousel_uploaded": "अभी तक कोई हिंडोला इमेज अपलोड नहीं की गई है",
+      "no_gallery_uploaded": "अभी तक कोई गैलरी इमेज अपलोड नहीं की गई है",
+      "rating": "रेटिंग",
+      "reviews": "समीक्षाएं",
+      "edit_store": "स्टोर संपादित करें",
+      "save_changes": "परिवर्तन सहेजें",
+      "store_management_desc": "अपने स्टोर प्रोफाइल और सेटिंग्स प्रबंधित करें",
+      "orders_management": "ऑर्डर प्रबंधन",
+      "orders_management_desc": "सभी विक्रेताओं के सभी ऑर्डर्स देखें और प्रबंधित करें",
+      "export_csv": "सीएसवी निर्यात करें",
+      "refresh": "रिफ्रेश",
+      "view_by_vendor": "विक्रेता द्वारा देखें",
+      "export_all_invoices": "सभी इनवॉइस पीडीएफ निर्यात करें",
+      "quick_filters": "त्वरित फ़िल्टर",
+      "show_advanced_filters": "उन्नत फ़िल्टर दिखाएं",
+      "hide_advanced_filters": "उन्नत फ़िल्टर छुपाएं",
+      "search_orders_admin_placeholder": "ऑर्डर, ग्राहक का नाम, ईमेल, ऑर्डर नंबर खोजें...",
+      "order_status_filter": "ऑर्डर की स्थिति",
+      "payment_status_filter": "भुगतान की स्थिति",
+      "apply_filters": "फ़िल्टर लागू करें",
+      "clear_all_filters": "सभी फ़िल्टर साफ करें",
+      "all_methods": "सभी तरीके",
+      "sort_by": "इसके अनुसार क्रमबद्ध करें",
+      "min_amount": "न्यूनतम राशि",
+      "max_amount": "अधिकतम राशि",
+      "no_orders_found": "कोई ऑर्डर नहीं मिला।",
+      "vendor": "विक्रेता",
+      "vendors": "विक्रेता",
+      "payment_method_filter": "भुगतान का तरीका",
+      "items_per_page": "प्रति पृष्ठ वस्तुएं",
+      "previous": "पिछला",
+      "next": "अगला",
+      "showing": "दिखा रहा है",
+      "to": "से",
+      "of": "का",
+      "results": "परिणाम"
+    }
+  }
+}
