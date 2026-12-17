@@ -66,8 +66,10 @@ export default function AuthMiddleware({ children }: AuthMiddlewareProps) {
     }
   }, [loading, isAuthenticated, user, pathname, router]);
 
-  // Show loading state
-  if (loading) {
+  // Public onboarding and seller login don't need the stored seller session
+  // to render. Protected pages still wait for authentication.
+  const isPartnerEntry = pathname === '/partner-with-us' || pathname === '/partner-with-us/login';
+  if (loading && !isPartnerEntry) {
     return (
       <div className="min-h-screen flex items-center justify-center">
         <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-gray-900"></div>
