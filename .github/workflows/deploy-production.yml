@@ -1,0 +1,41 @@
+# Every push to main: check, build on the server, go live, then publish a version (v1.0.1, v1.0.2, ...).
+# To go back: Actions > Deploy to production > Run workflow > choose an older version under Tags.
+name: Deploy to production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      VERSION: v1.0.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and deploy
+        env:
+          DEPLOY_KEY: ${{ secrets.PROD_DEPLOY_KEY }}
+        run: |
+          set -euo pipefail
+          umask 077; mkdir -p ~/.ssh
+          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/deploy
+          echo '13.204.178.7 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPlxarIR+hQ5TuzivnTyc+jCcq88nBl8nc+m74GdfKV1' > ~/.ssh/known_hosts
+          git archive --format=tar.gz HEAD | ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o ServerAliveInterval=30 ubuntu@13.204.178.7 "$VERSION"
+
+      - name: Publish the version
+        if: github.ref_type == 'branch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release view "$VERSION" >/dev/null 2>&1 || gh release create "$VERSION" --target "$GITHUB_SHA" --generate-notes
